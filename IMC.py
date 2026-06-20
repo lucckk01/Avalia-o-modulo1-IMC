@@ -10,7 +10,7 @@ altura=float(input("informe sua altura para o calculo : "))
 
 IMC = peso / (altura ** 2)
 
-print (f"seu IMC é de {IMC}")
+print (f"seu IMC é de {IMC:.2f}")
 
 if IMC <= 18.5:
     print("infelizmente voce esta abaixo do peso.")
